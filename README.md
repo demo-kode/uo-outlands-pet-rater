@@ -1,10 +1,10 @@
 # UO Outlands Pet Rater
 
+[**Open Pet Rater in your browser**](https://demo-kode.github.io/uo-outlands-pet-rater/) · [Download for offline use (.zip)](https://github.com/demo-kode/uo-outlands-pet-rater/archive/refs/heads/main.zip)
+
 Rate and compare tameable pets in UO Outlands. Paste a screenshot of a pet’s **Details** panel to get a score and tier, or search the list of 233 pets and enter the percentages yourself.
 
-**[Download UO Outlands Pet Rater (.zip)](https://github.com/demo-kode/uo-outlands-pet-rater/archive/refs/heads/main.zip)** · [View the standalone HTML](./Pet-Rater.html)
-
-Extract the ZIP and open **Pet-Rater.html** in a modern browser. You can share the HTML file on its own. It works offline without a UO installation.
+[![Pet Rater showing Aegis Scorpion stat priorities and three pets ranked from S-Tier to B-Tier](./pet-rater-preview.jpg)](https://demo-kode.github.io/uo-outlands-pet-rater/)
 
 ## Rate a pet
 
@@ -19,6 +19,10 @@ The reader understands names like *A Lemura* and *Silk the Black Widow*. It uses
 Turn on **Compare** and paste one screenshot at a time. The table ranks pets from highest to lowest score. Select a name to review its screenshot or correct a stat. An asterisk marks a partial rating based on the available stats.
 
 With Compare off, each new scan replaces the previous pet. Screenshots and comparisons stay in the browser tab and clear when you reload or close it.
+
+## Use it offline
+
+Extract the [ZIP](https://github.com/demo-kode/uo-outlands-pet-rater/archive/refs/heads/main.zip) and open [Pet-Rater.html](./Pet-Rater.html) in a modern browser. You can share that single file. It includes the screenshot reader and works without a UO installation.
 
 ## Credits
 
